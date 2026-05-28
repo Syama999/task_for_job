@@ -1,0 +1,53 @@
+Пример запроса:
+GET /api/v1/stores/available
+в параметры также можно передать айди юзера и координаты, но это уже обговаривается и должно быть связано с остальной логикой. 
+
+Пример ответа: 
+json
+{
+  "success": true,
+  "data": {
+    "stores": [
+      {
+        "id": "metro_001",
+        "name": "METRO",
+        "delivery_time": "21:00–23:00",
+        "delivery_type": "scheduled",
+        "nearest_slot": "2025-01-15T21:00:00Z",
+        "image_url": "https://cdn.example.com/logos/metro.png",
+        "link": "https://metro.example.com/shop/checkout?store=metro_001",
+        "is_available": true
+      },
+      {
+        "id": "ashan_001",
+        "name": "Ашан",
+        "delivery_time": "18:00–20:00",
+        "delivery_type": "scheduled",
+        "nearest_slot": "2025-01-15T18:00:00Z",
+        "image_url": "https://cdn.example.com/logos/ashan.png",
+        "link": "https://ashan.example.com/checkout?store=ashan_001",
+        "is_available": true
+      },
+      {
+        "id": "vkusvill_001",
+        "name": "ВкусВилл",
+        "delivery_time": "от 20 до 60 минут",
+        "delivery_type": "express",
+        "nearest_slot": null,
+        "image_url": "https://cdn.example.com/logos/vkusvill.png",
+        "link": "https://vkusvill.example.com/order?store=vkusvill_001",
+        "is_available": true
+      },
+      {
+        "id": "victoria_001",
+        "name": "ВИКТОРИЯ",
+        "delivery_time": "17:00–19:00",
+        "delivery_type": "scheduled",
+        "nearest_slot": "2025-01-15T17:00:00Z",
+        "image_url": "https://cdn.example.com/logos/victoria.png",
+        "link": "https://victoria.example.com/cart?store=victoria_001",
+        "is_available": true
+      }
+    ]
+  }
+}
